@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Everyday talk",
+    "how": "Just as you'd say it at home.",
+    "text": "I was going to cook tonight, but there's nothing in the fridge except half an onion and some cheese. Shall we get a curry and eat it in front of the telly?"
+  },
+  {
+    "title": "Names and places",
+    "how": "Say the names however you'd normally say them.",
+    "text": "Siobhan and Rajesh are driving from Aberystwyth to Loughborough on Thursday, then flying out of Gatwick to see Magdalena in Lisbon. Their neighbour Dominic is looking after the dog."
+  },
+  {
+    "title": "Numbers, dates and money",
+    "how": "Read the figures out the way you'd say them on the phone.",
+    "text": "The invoice came to £1,850, which is 12% more than last year. Please pay it by 23 September 2027, and quote reference 40619 if you ring us before 4:30."
+  },
+  {
+    "title": "Technical words",
+    "how": "At your usual pace.",
+    "text": "The latest build fails because the parser returns null when the JSON file is empty. I've added a unit test and restarted the Docker container, so the API should respond again."
+  },
+  {
+    "title": "Fast and casual",
+    "how": "Quickly, the way you'd leave a voice note for a friend.",
+    "text": "Yeah, no, I'm running a bit late, sorry, the bus just didn't turn up. Grab us a table if you can and order me whatever you're having. I won't be long, I promise."
+  },
+  {
+    "title": "A message",
+    "how": "Say the words and leave the punctuation out. The pauses are enough.",
+    "text": "Hi Priya, thanks for sending that over! Quick question: is the meeting still on this afternoon, and should I bring the printed copies? If not, no problem; I'll just email them. Speak soon, Tom."
+  },
+  {
+    "title": "Words that sound alike",
+    "how": "Nice and natural. The model has to work out which word you mean.",
+    "text": "They're leaving their coats over there, whatever the weather. We knew the new route through the woods would take an hour, so our guide allowed for a quiet break by the weir, quite close to where you were."
+  },
+  {
+    "title": "A longer thought",
+    "how": "As if you're thinking it through while you talk.",
+    "text": "I keep thinking we don't have to decide everything today. If we try the small version first and people use it, we'll know what's worth building, and if they don't, we've only lost a week."
+  }
+]

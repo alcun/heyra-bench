@@ -1,0 +1,20 @@
+target/
+target-dev/
+data/
+results/report.html
+live/takes/
+live/state*.json
+live/run.log
+models/
+out/
+data/my-voice/
+results/*/my-voice.jsonl
+data-full/
+results-full/
+blind.jsonl
+
+# Transcripts of these may not be passed on
+results/*/gigaspeech.jsonl
+results/*/spgispeech.jsonl
+results/*/noise/
+live/

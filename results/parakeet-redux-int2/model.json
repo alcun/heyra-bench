@@ -1,0 +1,13 @@
+{
+  "name": "parakeet-redux-int2",
+  "dir": "C:\\dev\\heyra-bench-models\\parakeet-redux-int2",
+  "mb": 60.129436,
+  "load_secs": 1.2508872,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "provider": "cpu",
+  "hotwords": null,
+  "machine": "AMD Ryzen 7 5800X3D",
+  "as_app": true
+}

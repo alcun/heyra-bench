@@ -1,0 +1,74 @@
+heyra-bench: word errors and speed for speech models, on your own computer
+
+  heyra-bench all
+      Everything: download the test clips and every model Heyra offers, run them
+      all, and open the results page.
+
+  heyra-bench models
+      The models Heyra offers, and which are already here.
+
+  heyra-bench get <model>
+      Download a model (or find the copy Heyra already has).
+
+  heyra-bench add <folder>
+  heyra-bench add <link> [--yes]
+      Bring your own model: a folder here, or a link to one on Hugging Face.
+      A link shows what would be downloaded; --yes downloads it.
+
+  heyra-bench remove <model>
+      Take one of yours off the list, and delete it if the bench downloaded it.
+
+  heyra-bench fetch [--per-set 100] [set ...]
+      Download test clips into data/: an even sample of each Open ASR
+      Leaderboard English set, and DisfluencySpeech. Your own clips go in
+      data/<any name>/ as a .wav with a .txt of what was said beside it.
+
+  heyra-bench fetch --full [set ...]
+      Download every clip of the seven public sets the leaderboard averages
+      today into data-full/: about 20 GB, 155 hours of speech. Stops and
+      resumes where it left off.
+        --sizes                how big each set is, without downloading
+        --pieces 1             stop after this many files of each set
+
+  heyra-bench fetch --language de
+      Download 100 clips of another language, 50 to 90 MB: de, fr, es, it, pl, uk,
+      several with commas, or all. They're kept apart from the English sets and
+      never counted in their average.
+
+  heyra-bench run <model>
+  heyra-bench run <name> <model folder>
+      Transcribe every clip with a listed model, or any folder holding
+      a sherpa-onnx speech model.
+      Stops and resumes where it left off.
+        --sets ami,voxpopuli   only these sets of clips
+        --language de          only the clips of this language, if the model speaks it
+        --speaks de,fr         say so, for a model that doesn't list its languages
+        --again                do finished clips again; the old results stay until it's done
+        --json                 one event a line on standard output, for the app
+        --threads 4            as Heyra
+        --provider cpu         (sherpa-onnx's macOS build has no Core ML; it falls back to cpu)
+        --hotwords words.txt   bias toward these words (one per line)
+        --hotwords-score 1.5
+        --bpe-vocab bpe.vocab  the model's sentencepiece vocabulary, so plain words
+                               in the hotwords file are split into its pieces
+        --pad / --tail 0.25    seconds of silence before and after each clip
+        --standard             the full sets from data-full/, each clip whole as the
+                               leaderboard feeds them, with results in results-full/
+
+  heyra-bench run <model> --noise
+  heyra-bench run <name> <model folder> --noise
+      56 of the clips again with noise behind them, from 20 dB below the voice
+      to 5 dB above it: other people talking, a low rumble and hiss. Then four
+      minutes of noise with nobody talking. Kept apart, in results/<model>/noise/.
+      Stops and resumes. --again, --threads, --provider and --json go with it.
+
+  heyra-bench report --noise
+      Words wrong in every 100 at each level of noise, with the range.
+
+  heyra-bench report
+      Word error rate per set and speed per model; writes results/report.html.
+      Counted by the Open ASR Leaderboard's rules, with this bench's own count
+      beside. --standard reports the full sets, from results-full/.
+        --language de          how the models that speak it compare; or all
+
+  --root <dir> on any command: where data/, models/ and results/ live (default: here).

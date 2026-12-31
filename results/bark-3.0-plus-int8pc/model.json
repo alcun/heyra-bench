@@ -1,0 +1,10 @@
+{
+  "name": "bark-3.0-plus-int8pc",
+  "dir": "bark-3.0-plus-int8pc",
+  "mb": 672.6008,
+  "load_secs": 1.222363,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "machine": "Apple MacBook"
+}

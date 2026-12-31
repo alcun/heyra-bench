@@ -1,0 +1,10 @@
+{
+  "name": "fluid-speech-mini",
+  "dir": "fluid-mini-q4all",
+  "mb": 60.149754,
+  "load_secs": 0.44658637,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "machine": "Apple MacBook"
+}

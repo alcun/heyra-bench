@@ -1,0 +1,10 @@
+{
+  "name": "fluid-speech-mini-q4grid",
+  "dir": "fluid-mini-q4grid",
+  "mb": 60.12061,
+  "load_secs": 0.4051759,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "machine": "Apple MacBook"
+}

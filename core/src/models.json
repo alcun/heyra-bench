@@ -1,0 +1,69 @@
+[
+  {
+    "id": "parakeet-ultra",
+    "name": "Parakeet Ultra",
+    "note": "Every word, in English and 24 European languages",
+    "languages": ["bg", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "de", "el", "hu", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl", "es", "sv", "ru", "uk"],
+    "credit": "Moondream, built on NVIDIA Parakeet TDT 0.6B v3, CC BY 4.0: https://huggingface.co/moondream/parakeet-ultra",
+    "mb": 488,
+    "dir": "sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8",
+    "has": "encoder.int8.weights",
+    "sha256": "daf0c8a415d98707b4d0815387d9fce02449725710f7447062578a5dd823d50b",
+    "sources": [
+      "https://github.com/alcun/heyra-desktop/releases/download/model-parakeet-ultra/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8.tar.bz2",
+      "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8.tar.bz2"
+    ]
+  },
+  {
+    "id": "bark-3.0-clean",
+    "name": "Bark 3.0 Clean",
+    "note": "English, without the um and uh",
+    "credit": "Underdog (Conway Research), CC BY 4.0: https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Clean",
+    "mb": 399,
+    "dir": "underdog-bark-3.0-clean-int8",
+    "sha256": "2ef1a099b74a52cf28189b6f4bee407e8232065d4d615f6ecabcd687d66c2eb3",
+    "sources": [
+      "https://github.com/alcun/heyra-desktop/releases/download/model-bark-3.0-clean/underdog-bark-3.0-clean-int8.tar.bz2"
+    ]
+  },
+  {
+    "id": "fluid-speech-mini",
+    "name": "Fluid Speech Mini",
+    "note": "English, every word",
+    "credit": "Fluid Speech Mini by FluidVoice, built on NVIDIA Parakeet TDT 0.6B v3 and Moondream Parakeet Ultra, CC BY 4.0: https://huggingface.co/FluidVoice-Labs/fluid-speech-mini-onnx",
+    "mb": 312,
+    "dir": "fluidvoice-fluid-speech-mini",
+    "sha256": "20caa640d57487093d6c4941a2f5261608d28f77f07c4ea90952b5efb9293a0c",
+    "sources": [
+      "https://github.com/alcun/heyra-desktop/releases/download/model-fluid-speech-mini/fluidvoice-fluid-speech-mini.tar.bz2"
+    ]
+  },
+  {
+    "id": "parakeet-v2",
+    "name": "Parakeet v2",
+    "note": "English, meetings and calls",
+    "credit": "NVIDIA, CC BY 4.0: https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2",
+    "mb": 460,
+    "dir": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8",
+    "sha256": "157c157bc51155e03e37d2466522a3a737dd9c72bb25f36eb18912964161e1ad",
+    "sources": [
+      "https://github.com/alcun/heyra-desktop/releases/download/model-parakeet-v2/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2",
+      "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2"
+    ]
+  },
+  {
+    "id": "parakeet-v3-rebuilt",
+    "name": "Parakeet v3",
+    "note": "Every word, in English and 24 European languages",
+    "languages": ["bg", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "de", "el", "hu", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl", "es", "sv", "ru", "uk"],
+    "credit": "NVIDIA, CC BY 4.0: https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
+    "mb": 488,
+    "dir": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8",
+    "has": "encoder.int8.weights",
+    "sha256": "45894326b0394a80b928be7f80dad937e94275acd0ebbd8de356c95f4d539f9d",
+    "sources": [
+      "https://github.com/alcun/heyra-desktop/releases/download/model-parakeet-v3/parakeet-v3-int8-2026-12-25.tar.bz2",
+      "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2"
+    ]
+  }
+]

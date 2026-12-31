@@ -1,0 +1,10 @@
+{
+  "name": "fluid-speech-mini-int8pc",
+  "dir": "fluid-mini-int8pc",
+  "mb": 672.53516,
+  "load_secs": 0.678226,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "machine": "Apple MacBook"
+}

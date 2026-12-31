@@ -1,0 +1,23 @@
+[package]
+name = "bench-core"
+description = "Heyra Bench's engine: running speech models, scoring them, and the clips and results on disk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bzip2 = "0.6.1"
+claxon = "0.4.3"
+flate2 = "1.1"
+hound = "3.5.1"
+num-bigint = "0.4.8"
+parquet = { version = "60.3", default-features = false, features = ["snap"] }
+regex = "1.13"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+sha2 = "0.11.0"
+# The same engine, at the same version, as Heyra.
+sherpa-onnx = "=1.13.8"
+tar = "0.4.46"
+unicode-normalization = "0.1.25"
+ureq = "3"

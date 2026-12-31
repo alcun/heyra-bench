@@ -1,0 +1,13 @@
+{
+  "name": "peel-listen-1-71mb",
+  "dir": "C:\\dev\\heyra-bench\\models\\peel-listen-1-71mb-e0b0d51",
+  "mb": 70.72938,
+  "load_secs": 0.5562612,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "provider": "cpu",
+  "hotwords": null,
+  "machine": "AMD Ryzen 7 5800X3D",
+  "as_app": true
+}

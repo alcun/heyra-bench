@@ -1,0 +1,10 @@
+{
+  "name": "bark-3.0-clean-int8pc",
+  "dir": "bark-3.0-clean-int8pc",
+  "mb": 672.6005,
+  "load_secs": 0.8612913,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "machine": "Apple MacBook"
+}

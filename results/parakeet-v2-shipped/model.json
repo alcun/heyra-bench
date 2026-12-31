@@ -1,0 +1,13 @@
+{
+  "name": "parakeet-v2-shipped",
+  "dir": "C:\\dev\\heyra-bench-models\\parakeet-v2-shipped",
+  "mb": 661.1811,
+  "load_secs": 1.6922779,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "provider": "cpu",
+  "hotwords": null,
+  "machine": "AMD Ryzen 7 5800X3D",
+  "as_app": true
+}

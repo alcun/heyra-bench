@@ -1,0 +1,12 @@
+{
+  "name": "parakeet-v2",
+  "dir": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8",
+  "mb": 661.1811,
+  "load_secs": 0.8247879,
+  "pad": 0.0,
+  "tail": 0.0,
+  "threads": 4,
+  "provider": "cpu",
+  "hotwords": null,
+  "machine": "Apple MacBook"
+}
