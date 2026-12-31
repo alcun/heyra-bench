@@ -48,6 +48,8 @@ fn main() {
             WindowOptions {
                 window_bounds: Some(WindowBounds::Windowed(bounds)),
                 window_min_size: Some(size(px(960.), px(640.))),
+                // Linux: matches the .desktop file, for the icon.
+                app_id: Some("heyra-bench".into()),
                 titlebar: Some(TitlebarOptions { title: Some("Heyra Bench".into()), ..Default::default() }),
                 ..Default::default()
             },

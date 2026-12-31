@@ -1,6 +1,7 @@
 name: CI
 
-# Tests on every push, and builds the Windows download. A version tag (v0.2.0) publishes it.
+# Tests on every push, and builds the Windows and Linux downloads. A version tag (v0.2.0)
+# publishes them; packaging/mac-release.sh makes the Mac one, signed and notarized on Al's Mac.
 on:
   push:
     branches: [main]
@@ -45,8 +46,30 @@ jobs:
           name: HeyraBench
           path: HeyraBench.zip
 
+  linux:
+    # The oldest runner, so the file runs on older systems too.
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libxkbcommon-x11-dev libwayland-dev libx11-xcb-dev libxcb1-dev libfontconfig-dev desktop-file-utils xvfb mesa-vulkan-drivers dbus-x11
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test --locked --no-fail-fast
+      - run: cargo build --release --locked
+      - run: ./packaging/appimage.sh
+      - name: Start it
+        run: |
+          export APPIMAGE_EXTRACT_AND_RUN=1
+          timeout --preserve-status 25 dbus-run-session xvfb-run -a target/package/HeyraBench.AppImage || code=$?
+          # 143: still running when it was told to stop.
+          [ "${code:-0}" = 143 ]
+      - uses: actions/upload-artifact@v4
+        with: { name: linux, path: target/package/HeyraBench.AppImage, if-no-files-found: error }
+
   publish:
-    needs: [test, windows]
+    needs: [test, windows, linux]
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     steps:
@@ -54,6 +77,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: HeyraBench
+      - uses: actions/download-artifact@v4
+        with:
+          name: linux
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" HeyraBench.zip --repo "$GITHUB_REPOSITORY" --title "Heyra Bench ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
+        run: gh release create "$GITHUB_REF_NAME" HeyraBench.zip HeyraBench.AppImage --repo "$GITHUB_REPOSITORY" --title "Heyra Bench ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md

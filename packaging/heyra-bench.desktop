@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Heyra Bench
+Comment=Test speech-to-text models by ear and by number
+Exec=heyra-bench
+Icon=heyra-bench
+Terminal=false
+Categories=AudioVideo;Audio;
