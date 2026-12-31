@@ -12,6 +12,17 @@ permissions:
   contents: write
 
 jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    env:
+      RUSTFLAGS: -C target-feature=+crt-static
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+      # Not --release: some tests use pretend recordings, which only a debug build has.
+      - run: cargo test --locked --no-fail-fast
+
   windows:
     runs-on: windows-2022
     timeout-minutes: 60
@@ -21,7 +32,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: Swatinem/rust-cache@v2
-      - run: cargo test --release --locked
       - run: cargo build --release --locked
       - name: Package
         shell: pwsh
@@ -34,9 +44,16 @@ jobs:
         with:
           name: HeyraBench
           path: HeyraBench.zip
-      - name: Publish
-        if: startsWith(github.ref, 'refs/tags/v')
-        shell: bash
-        env:
+
+  publish:
+    needs: [test, windows]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: HeyraBench
+      - env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" HeyraBench.zip --repo "$GITHUB_REPOSITORY" --title "Heyra Bench ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
