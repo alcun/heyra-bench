@@ -3,9 +3,14 @@
 Test speech-to-text models by ear and by number: on public clips, in noise, on your own voice
 and with your own models. Everything runs on your computer.
 
-**[Download for Windows](https://github.com/alcun/heyra-bench/releases/latest/download/HeyraBench.zip)**:
-unzip it and open Heyra Bench. Windows warns you, as it isn't signed: choose More info, then Run anyway.
-Mac and Linux aren't built or tested yet. [Results on Heyra's site](https://heyra.alcun.dev/bench).
+Download it for:
+
+- **[Mac](https://github.com/alcun/heyra-bench/releases/latest/download/HeyraBench.dmg)**, Apple Silicon, macOS 13 or later: open it and drag Heyra Bench to Applications.
+- **[Windows](https://github.com/alcun/heyra-bench/releases/latest/download/HeyraBench.zip)**, 10 or 11, 64-bit: unzip it and open Heyra Bench.
+  Windows warns you, as it isn't signed: choose More info, then Run anyway.
+- **[Linux](https://github.com/alcun/heyra-bench/releases/latest/download/HeyraBench.AppImage)**, 64-bit: allow it to run as a program, then open it.
+
+[Results on Heyra's site](https://heyra.alcun.dev/bench).
 
 Some test sets' transcripts can't be passed on, so results for podcasts (GigaSpeech), finance calls
 (SPGISpeech) and noise aren't in this repository. Run the bench and you'll have your own.
